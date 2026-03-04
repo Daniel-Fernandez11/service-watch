@@ -17,8 +17,7 @@ ServiceWatch provides a simple and reliable way to monitor services automaticall
 
 # Examples
 
-./service-watch.sh ssh cron
-./service-watch.sh nginx docker
+./service-watch.sh ssh cron    ./service-watch.sh nginx docker
 
 # Logs
 
@@ -30,11 +29,8 @@ Each log entry includes a timestamp and the service name.
 
 # Requirements
 
-Bash shell 
-Linux system with systemd
-cron (optional)
+Bash shell, Linux system with systemd, cron (optional).
 
 # Author
 
-Jose Daniel Fernandez
-GitHub: https://github.com/Daniel-Fernandez11
+Jose Daniel Fernandez - GitHub: https://github.com/Daniel-Fernandez11
